@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #000;
+    color: #fff;
+    font-family: Arial, sans-serif; 
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 40px;
+}
+
+.nav .logo img{
+    width: 180px;
+    height: auto;
+}
+
+.nav .menu {
+    display: flex;
+    gap: 50px;
+}
+
+.menu a{
+    text-decoration: none;
+    font-size: 25px;
+    color: #fff;
+}
+
+.nav button{
+    font-size: 25px;
+    background-color:#383535;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    padding: 15px 25px;
+    border-radius: 5px;
+}
+
+.heading{
+    text-align: center;
+    margin: 75px 0 55px;
+}
+
+.heading h1{
+    font-size: 160px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.section .section-button{
+    padding: 20px 40px;
+    border-radius: 50px;
+    background-color: #121212;
+    border: 1px solid transparent;
+    color: #fff;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.section-button{
+    transition: all 0.3s;
+}
+
+.section-button:hover {
+    background-color: #D87B4C;
+    color: #000;
+    transform: scale(1.05);
+}
+
+.content{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 50px;
+    margin: 40px;
+}
+
+
+.content .cards{
+    width: 100%;
+    height: 650px;;
+    flex: 1;
+    min-width: 0;
+    background-color: #121212;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.cards .img img{
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.cards .content-type{
+    display: inline-block;
+    margin-top:20px;
+    margin-left:20px;
+    font-size: 15px;
+    padding: 10px 20px;
+    background-color: #591F09;
+    color: #D87B4C;
+    border-radius: 30px;
+}
+
+.cards .card-content{
+    padding: 20px;
+}
+
+.cards .card-content h3{
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.cards .card-content .date{
+    font-size: 14px;
+    color: #999;
+    margin-top: 15px;
+}
